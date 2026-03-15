@@ -1,4 +1,4 @@
-import productImage from '../logo.svg';
+import productImage from '../assets/product-headphones.svg';
 
 const product = {
   name: 'Wireless Headphones',

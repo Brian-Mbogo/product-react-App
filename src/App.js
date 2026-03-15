@@ -1,11 +1,11 @@
 import ProductCard from './components/product/ProductCard';
 import './App.css';
+import welcomeImage from './assets/welcome.svg';
 
 const firstName = "Alex"; // Change to your first name
 
 function App() {
   const showImage = firstName !== "";
-  const welcomeImageSrc = `${process.env.PUBLIC_URL || ''}/logo192.png`;
 
   return (
     <div className="App">
@@ -16,7 +16,7 @@ function App() {
           <h1>Hello, {firstName || "there"}!</h1>
           {showImage && (
             <img 
-              src={welcomeImageSrc} 
+              src={welcomeImage} 
               alt="Welcome" 
               className="welcome-img"
             />
